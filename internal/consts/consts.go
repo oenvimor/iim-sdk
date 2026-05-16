@@ -22,4 +22,5 @@ const (
 	CORP_XFYUN      = "Xfyun"
 	CORP_ALIYUN     = "Aliyun"
 	CORP_MIDJOURNEY = "Midjourney"
+	CORP_MINIMAX    = "MiniMax"
 )

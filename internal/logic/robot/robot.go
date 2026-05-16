@@ -2,6 +2,7 @@ package robot
 
 import (
 	"context"
+
 	"github.com/iimeta/iim-sdk/internal/consts"
 	"github.com/iimeta/iim-sdk/internal/dao"
 	"github.com/iimeta/iim-sdk/internal/errors"
@@ -115,6 +116,8 @@ func (s *sRobot) Text(ctx context.Context, robot *model.Robot, message *model.Me
 		return service.Xfyun().Text(ctx, robot, message)
 	case consts.CORP_ALIYUN:
 		return service.Aliyun().Text(ctx, robot, message)
+	case consts.CORP_MINIMAX:
+		return service.Minimax().Text(ctx, robot, message)
 	default:
 		return nil, errors.New("Unknown Corp: " + robot.Corp)
 	}

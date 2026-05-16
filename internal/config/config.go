@@ -51,6 +51,7 @@ type Sdk struct {
 	Xfyun      *Xfyun      `json:"xfyun"`
 	Aliyun     *Aliyun     `json:"aliyun"`
 	Midjourney *Midjourney `json:"midjourney"`
+	Minimax    *Minimax    `json:"minimax"`
 }
 
 type OpenAI struct {
@@ -74,6 +75,10 @@ type Xfyun struct {
 }
 
 type Aliyun struct {
+	Models map[string]*Model `json:"models"`
+}
+
+type Minimax struct {
 	Models map[string]*Model `json:"models"`
 }
 

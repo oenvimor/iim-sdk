@@ -11,6 +11,7 @@ import (
 	_ "github.com/iimeta/iim-sdk/internal/logic/common"
 	_ "github.com/iimeta/iim-sdk/internal/logic/file"
 	_ "github.com/iimeta/iim-sdk/internal/logic/midjourney"
+	_ "github.com/iimeta/iim-sdk/internal/logic/minimax"
 	_ "github.com/iimeta/iim-sdk/internal/logic/openai"
 	_ "github.com/iimeta/iim-sdk/internal/logic/robot"
 	_ "github.com/iimeta/iim-sdk/internal/logic/session"
